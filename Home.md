@@ -1,6 +1,6 @@
 # Welcome to the OneGreenGov wiki!
 
-OneGreenGov is an initiative that is supporting public servants to contribute to a healthier planet, through practical actions that address climate change and other environmental challenges. It is focused building our network and organizing actions leading up to January 22nd, 2019 (because it's helpful
+OneGreenGov is an initiative that is supporting public servants to contribute to a healthier planet, through practical actions that address climate change and other environmental challenges. It is focused building our network and organizing actions leading up to January 22nd, 2019 (because it's helpful to have a date to work towards in getting started... but it's really just the start!)
 
 We're using GitHub to live our principle of "embrace technology." All of what we build is open and under the creative commons Licence. 
 
